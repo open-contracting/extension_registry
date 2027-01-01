@@ -13,7 +13,7 @@ This repository contains the two authoritative tables (CSV files) that list the 
 
 ### Adding a new version of an extension
 
-Create an issue or pull request about updating `extension_versions.csv`. See below on how to edit this file.
+Create an issue about updating `extension_versions.csv`. See below on how to edit this file.
 
 ## How to edit the CSV files
 
